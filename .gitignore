@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.cache/
+.ipynb_checkpoints/
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+.venv/
+venv/
+.DS_Store

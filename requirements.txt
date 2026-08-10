@@ -1,0 +1,8 @@
+# Triton 會跟著 torch 一起裝（Linux 的 torch wheel 內含 triton），不需要另外指定。
+torch>=2.4
+
+# CUDA C++ 版用 load_inline 編譯，需要 ninja 才快（沒有的話會退回很慢的路徑）
+ninja
+
+# 選用：跑 --sweep 之後想自己畫 roofline 圖時
+# matplotlib
